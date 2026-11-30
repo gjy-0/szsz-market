@@ -1,0 +1,6 @@
+﻿# LEGACY 样本：1.x 时代的路标正文副本（当前有效路标见仓库根的 market-gateway.txt）
+
+# market-gateway.txt - first address wins; "#" starts a comment; <= 4096 bytes / 5 lines.
+# replace the last line to move the gateway; clients re-read it within 24 h. updated 2026-11-29T03:54:49Z
+http://top.gajiyu.top:11867
+
